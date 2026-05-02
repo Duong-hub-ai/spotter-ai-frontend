@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { createTrip } from "../api/tripsApi";
+import LocationSelect from "../components/LocationSelect";
 import TripResult from "../components/TripResult";
 
 export default function PlannerPage() {
   const [form, setForm] = useState({
-    current_location: "Chicago, IL",
-    pickup_location: "St. Louis, MO",
-    dropoff_location: "Dallas, TX",
+    current_location: "",
+    pickup_location: "",
+    dropoff_location: "",
     current_cycle_used: 12,
   });
 
@@ -67,21 +68,21 @@ export default function PlannerPage() {
         className="mt-5 grid gap-4 rounded-2xl border border-cyan-300/20 bg-white/95 p-4 shadow-xl shadow-black/25 backdrop-blur sm:mt-6 sm:p-6"
       >
         <div className="grid gap-4 md:grid-cols-2">
-          <Input
+          <LocationSelect
             label="Current Location"
             name="current_location"
             value={form.current_location}
             onChange={updateField}
           />
 
-          <Input
+          <LocationSelect
             label="Pickup Location"
             name="pickup_location"
             value={form.pickup_location}
             onChange={updateField}
           />
 
-          <Input
+          <LocationSelect
             label="Dropoff Location"
             name="dropoff_location"
             value={form.dropoff_location}

@@ -229,8 +229,9 @@ export default function TripsPage() {
           ))}
         </div>
 
-        <div className="hidden overflow-x-auto md:block">
-          <table className="min-w-full table-fixed bg-white/60 text-sm text-slate-800">
+        <div className="hidden overflow-hidden rounded-2xl md:block">
+          <div className="overflow-x-auto">
+            <table className="min-w-full table-fixed bg-white/60 text-sm text-slate-800">
             <colgroup>
               <col className="w-[60px]" />
               <col className="w-[80px]" />
@@ -334,7 +335,8 @@ export default function TripsPage() {
                 </tr>
               ))}
             </tbody>
-          </table>
+            </table>
+          </div>
         </div>
       </section>
 
