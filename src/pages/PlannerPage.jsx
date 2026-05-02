@@ -5,9 +5,9 @@ import TripResult from "../components/TripResult";
 
 export default function PlannerPage() {
   const [form, setForm] = useState({
-    current_location: "",
-    pickup_location: "",
-    dropoff_location: "",
+    current_location: "Chicago, IL",
+    pickup_location: "St. Louis, MO",
+    dropoff_location: "Dallas, TX",
     current_cycle_used: 12,
   });
 
